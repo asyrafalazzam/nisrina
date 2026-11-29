@@ -684,27 +684,58 @@
       waNumber: "089668238080",
       quizQuestion: "Apa panggilan kesukaan aku?",
       quizAnswer: "sayang",
-      customMessage: "Selamat ulang tahun cintaku, sayangku, gemeskuu. Semoga di umur kamu yang baru ini, kamu bisa wujudin semua mimpi-mimpi kamu, selalu sehat, selalu bahagia, dan tentunya selalu sayang aku, selalu cinta aku.\n\nMaafin aku yaa sayaang kalo aku suka ngambek, suka ribet, atau kadang bikin kamu kesel. Tapi bubb, satu hal yang harus kamu tau, aku selalu cinta kamu, selalu dan selamanya.\n\nMakasih banyak yaa bubb udah selalu sabar sama aku dan selalu ada di samping aku. Jangan pernah ngerasa sendirian karena aku bakal selalu jadi rumah paling nyaman buat kamu pulang. Sekali lagi, happy birthday cintaku!",
+      customMessage: "Selamat ulang tahun cintaku, sayangku, gemeskuu ❤️ Semoga di umur kamu yang baru ini, kamu bisa wujudin semua mimpi-mimpi kamu, selalu sehat, selalu bahagia, dan tentunya selalu sayang aku, selalu cinta aku.\n\nMaafin aku yaa sayaang kalo aku suka ngambek, suka ribet, atau kadang bikin kamu kesel. Tapi bubb, satu hal yang harus kamu tau, aku selalu cinta kamu, selalu dan selamanya.\n\nMakasih banyak yaa bubb udah selalu sabar sama aku dan selalu ada di samping aku. Jangan pernah ngerasa sendirian karena aku bakal selalu jadi rumah paling nyaman buat kamu pulang. Sekali lagi, happy birthday cintaku!",
       openWhenKangen: "Kangen aku yaa bubb? Samaaa, aku juga kangen banget sama kamu cintakuuu. Sabar sebentar yaa sayang, nanti pas kita ketemu aku peluk yang lama biar kangennya lunas hehe",
-      openWhenCapek: "Sini peluk dulu sayaang, aku tau hari ini pasti capek banget buat kamu, tapi aku bangga banget sama gemeskuu yang udah kuat bertahan sejauh ini. Kamu nggak harus selalu kelihatan kuat di depan aku kok bubb, kalau capek cerita aja ke aku yaa, aku selalu dengerin.",
+      openWhenCapek: "Sini peluk dulu sayaang ,Aku tau hari ini pasti capek banget buat kamu, tapi aku bangga banget sama gemeskuu yang udah kuat bertahan sejauh ini. Kamu nggak harus selalu kelihatan kuat di depan aku kok bubb, kalau capek cerita aja ke aku yaa, aku selalu dengerin.",
       openWhenBerantem: "Maafin aku yaa sayaang kalo kita lagi beda pendapat atau sikap aku bikin kamu kesel. Aku nggak pernah ada niat nyakitin hati kamu bubb. Sebesar apa pun ngambek atau ribetnya aku, rasa cinta aku ke kamu jauh lebih besar dari segalanya. Baikan yaa cintakuu",
       openWhenSemangat: "Semangat terus yaa gemeskuu! Kamu itu hebat banget dan aku selalu percaya kamu bisa ngelewatin apa pun yang lagi kamu kerjain sekarang. Inget yaa bubb, apa pun hasilnya nanti, aku bakal selalu dukung dan bangga sama kamu!",
       customReasonsText: "Karena kamu selalu sabar ngadepin ngambek dan ribetnya aku\nKarena senyum dan ketawa kamu selalu bikin hari aku jauh lebih tenang\nKarena bareng kamu rasanya selalu nyaman kayak pulang ke rumah sendiri\nKarena kamu selalu dengerin cerita-cerita aku tanpa pernah bosen",
       senderName: "Azzaam Suami kamu :>",
       songTitle: "SEMPURNA",
-      songArtist: "Andra & The Backbone",
+      songArtist: "Kotak Musik Ulang Tahun",
       youtubeUrl: "",
       youtubeVideoId: ""
     };
 
-    const polaroidPhotos = [
-  "foto (1).jpeg",
-  "foto (2).jpeg",
-  "foto (3).jpeg",
-  "foto (4).jpeg",
-  "foto (5).jpeg",
-  "foto (6).jpeg",
-];
+    const embeddedDefaultPhotos = [
+      {
+        id: "default_photo_1",
+        dataUrl: "./foto (5).jpeg",
+        caption: "Momen gemes kita bareng",
+        date: "27 Jun 2026"
+      },
+      {
+        id: "default_photo_2",
+        dataUrl: "./foto (6).jpeg",
+        caption: "Senyum manis bubb bikin adem",
+        date: "27 Jun 2026"
+      },
+      {
+        id: "default_photo_3",
+        dataUrl: "./foto (1).jpeg",
+        caption: "Selalu nyaman di samping kamu",
+        date: "05 Okt 2026"
+      },
+      {
+        id: "default_photo_4",
+        dataUrl: "./foto (2).jpeg",
+        caption: "Pose peace favorit kita",
+        date: "05 Okt 2026"
+      },
+      {
+        id: "default_photo_5",
+        dataUrl: "./foto (3).jpeg",
+        caption: "Peluk erat buat cintaku",
+        date: "05 Okt 2026"
+      },
+      {
+        id: "default_photo_6",
+        dataUrl: "./foto (4).jpeg",
+        caption: "Selalu sayang kamu selamanya",
+        date: "05 Okt 2026"
+      }
+    ];
+
     const appState = { ...defaultState };
     const customPhotos = [...embeddedDefaultPhotos];
 
@@ -773,7 +804,7 @@
         subEl.textContent = appState.songArtist || "YouTube Music";
       } else {
         titleEl.textContent = musicSynth.isPlaying ? "Musik Aktif" : "Putar Musik";
-        subEl.textContent = "Kotak Musik Ulang Tahun";
+        subEl.textContent = appState.songTitle || "Kotak Musik Ulang Tahun";
       }
     }
 
